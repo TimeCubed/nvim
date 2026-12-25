@@ -90,8 +90,8 @@ registry.register({
 		})
 
 		-- this is disabled by default as of v0.11, so I reenable it here.
-		vim.diagnostic.config ({
-			virtual_text = true,
-		})
+		-- vim.diagnostic.config ({
+		-- 	virtual_text = true,
+		-- })
 	end
 })
