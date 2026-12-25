@@ -14,10 +14,13 @@ require('plugins.lualine')
 require('plugins.indent-blankline')
 require('plugins.nvim-web-devicons')
 require('plugins.tabscope')
+-- require('plugins.diagnostic-wrap')
+require('plugins.tiny-inline-diagnostic')
 
 -- functionality
 require('plugins.autopairs')
 require('plugins.telescope')
+require('plugins.telescope-file-browser')
 require('plugins.plenary')
 require('plugins.code-runner')
 require('plugins.winresize')
