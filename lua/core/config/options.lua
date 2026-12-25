@@ -50,6 +50,9 @@ opt.backspace = 'indent,eol,start'
 opt.splitright = true
 opt.splitbelow = true
 
+-- disable mouse
+opt.mouse = ''
+
 -- idk what this does either, so it'll stay as well.
 opt.iskeyword:append('-')
 
