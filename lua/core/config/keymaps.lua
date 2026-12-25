@@ -117,3 +117,8 @@ vim.keymap.set({'n', 'v', 'i'}, '<Up>',    '<NOP>')
 vim.keymap.set({'n', 'v', 'i'}, '<Down>',  '<NOP>')
 vim.keymap.set({'n', 'v', 'i'}, '<Left>',  '<NOP>')
 vim.keymap.set({'n', 'v', 'i'}, '<Right>', '<NOP>')
+
+--------   MISCELLANEOUS   --------
+vim.keymap.set('n', '<leader>e', function ()
+	vim.diagnostic.open_float({ border = 'rounded' })
+end)
