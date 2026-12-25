@@ -66,26 +66,26 @@ registry.register({
 
 				-- past me is lying, she forgot half these keybinds existed for a full YEAR.
 				-- THIS AIN'T INTUITIVE AT ALL
-				bufmap('n', '<leader>k'  , '<cmd>lua vim.lsp.buf.hover()<CR>')              -- Hover options
-				bufmap('n', '<leader>jd' , '<cmd>lua vim.lsp.buf.definition()<CR>')         -- Jump to Definition
+				bufmap('n', '<leader>k' ,  '<cmd>lua vim.lsp.buf.hover()<CR>')              -- Hover options
+				bufmap('n', '<leader>jd',  '<cmd>lua vim.lsp.buf.definition()<CR>')         -- Jump to Definition
 				bufmap('n', '<leader>jde', '<cmd>lua vim.lsp.buf.declaration()<CR>')        -- Jump to DEclaration
-				bufmap('n', '<leader>ji' , '<cmd>lua vim.lsp.buf.implementation()<CR>')     -- Jump to Implementation
+				bufmap('n', '<leader>ji',  '<cmd>lua vim.lsp.buf.implementation()<CR>')     -- Jump to Implementation
 				bufmap('n', '<leader>jtd', '<cmd>lua vim.lsp.buf.type_definition()<CR>')    -- Jump to Type Definition
-				bufmap('n', '<leader>re'  , '<cmd>lua vim.lsp.buf.references()<CR>')         -- References
-				bufmap('n', '<leader>fs' , '<cmd>lua vim.lsp.buf.signature_help()<CR>')     -- Function Signature
+				bufmap('n', '<leader>re',  '<cmd>lua vim.lsp.buf.references()<CR>')         -- References
+				bufmap('n', '<leader>fs',  '<cmd>lua vim.lsp.buf.signature_help()<CR>')     -- Function Signature
 
 				-- renames the current symbol the cursor is hovering over.
 				-- there you go, past me. that's what it does.
-				bufmap('n', '<leader>rn'       , '<cmd>lua vim.lsp.buf.rename()<CR>')             -- Rename
+				bufmap('n', '<leader>rn',  '<cmd>lua vim.lsp.buf.rename()<CR>')             -- Rename
 
 				-- 
-				bufmap('n', '<leader>uh' , '<cmd>lua vim.lsp.buf.code_action()<CR>')        -- Quick actions
-				bufmap('x', '<leader>uh' , '<cmd>lua vim.lsp.buf.range_code_action()<CR>')  -- Quick actions
+				bufmap('n', '<leader>uh',  '<cmd>lua vim.lsp.buf.code_action()<CR>')        -- Quick actions
+				bufmap('x', '<leader>uh',  '<cmd>lua vim.lsp.buf.range_code_action()<CR>')  -- Quick actions
 
 				-- diagnostic keybinds. I still have no idea what this does.
-				bufmap('n', '<leader>d'  , '<cmd>lua vim.diagnostic.open_float()<CR>')      -- Diagnostics open float
-				bufmap('n', '<leader>dp' , '<cmd>lua vim.diagnostic.goto_prev()<CR>')       -- Diagnostics go to Previous
-				bufmap('n', '<leader>dn' , '<cmd>lua vim.diagnostic.goto_next()<CR>')       -- Diagnostics go to next
+				bufmap('n', '<leader>df',  '<cmd>lua vim.diagnostic.open_float()<CR>')      -- Diagnostics open float
+				bufmap('n', '<leader>dp',  '<cmd>lua vim.diagnostic.goto_prev()<CR>')       -- Diagnostics go to Previous
+				bufmap('n', '<leader>dn',  '<cmd>lua vim.diagnostic.goto_next()<CR>')       -- Diagnostics go to next
 			end
 		})
 
